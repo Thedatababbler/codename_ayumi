@@ -578,10 +578,17 @@
       "agg_p2_r1_g2→agg_p2_r2_g1"
     ],
     "structure_summary": "14 agents [8×team_worker, 6×aggregator], 16-edge graph",
-    "solved_tasks": [],
-    "total_queries": 0,
-    "total_wins": 0,
-    "avg_accuracy": 0.0,
+    "solved_tasks": [
+      {
+        "task_id": "42",
+        "query": "A few players are playing a boardgame. The current state of the game is as follows. The beaver is watching a movie from 1795. The beaver will turn two",
+        "accuracy": 25.0,
+        "timestamp": "2026-06-08T17:36:51.555461"
+      }
+    ],
+    "total_queries": 2,
+    "total_wins": 2,
+    "avg_accuracy": 12.5,
     "avg_tokens": 0,
     "avg_time_seconds": 0.0,
     "source": "seed",

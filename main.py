@@ -16,8 +16,10 @@ Usage:
 import sys
 import random
 import argparse
+import json
 import logging
 from pathlib import Path
+from datetime import datetime
 from typing import Dict, Any, List, Optional, Union
 
 from src.meta_model.metamodel import MetaModel
@@ -28,6 +30,8 @@ from src.meta_model.experience import consolidate_evolution_trace
 from src.meta_model.mas_index import MASIndex
 from src.dataset.load_dataset import load_dataset
 from src.mas.interpreter import interpret_mas
+from src.mas.loader import load_mas_from_file
+from src.graph import mas_spec_to_graph_record
 
 
 def fmt_acc(v):
@@ -413,7 +417,6 @@ def _run_single_batch(
     # so each run gets its own fresh memory, nested under the dataset's directory.
     # Callers can pass an explicit memory_path to load an existing memory file.
     if memory_path is None:
-        from datetime import datetime
         safe_ds = dataset_name.replace("/", "_").replace(" ", "_")
         indicator = datetime.now().strftime("%Y%m%d_%H%M%S")
         mem_dir = Path("dataset") / safe_ds
@@ -847,9 +850,10 @@ def _run_single_batch(
     logger.info("STEP 7: FINAL EVALUATION & SAVE RESULTS")
     logger.info("=" * 80)
 
-    # Save best config for final evaluation
-    # Name it "evomas.yaml" so outputs go to output/{dataset}/evomas/
-    final_config_path = temp_dir / "evomas.yaml"
+    # Save best config with a unique stem so final outputs never reuse a stale
+    # evomas_<model>/ cache directory from a previous run.
+    final_run_id = datetime.now().strftime("%Y%m%d_%H%M%S")
+    final_config_path = temp_dir / f"evomas_{final_run_id}.yaml"
     save_config(final_config, str(final_config_path))
 
     # Run final evaluation with save_outputs=True
@@ -867,6 +871,30 @@ def _run_single_batch(
         llm_as_judge=None,
         skip_evaluation=False
     )
+
+    try:
+        graph_spec = load_mas_from_file(final_config_path)
+        graph_trace = [
+            entry
+            for task_trace in final_result.get("task_traces", [])
+            for entry in task_trace.get("trace", [])
+        ]
+        graph_record = mas_spec_to_graph_record(
+            mas_spec=graph_spec,
+            query=task_query,
+            query_id=task_id_str,
+            dataset=dataset_name,
+            reward=final_reward,
+            stats=final_stats,
+            trace=graph_trace,
+        )
+        graph_dataset_path = Path(output_dir) / "graph_dataset.jsonl"
+        graph_dataset_path.parent.mkdir(parents=True, exist_ok=True)
+        with graph_dataset_path.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(graph_record, ensure_ascii=False) + "\n")
+        logger.info(f"Graph dataset record appended to: {graph_dataset_path}")
+    except Exception as e:
+        logger.warning(f"Failed to export graph dataset record: {e}")
 
     # Clean up temp directory
     import shutil
@@ -897,7 +925,10 @@ def _run_single_batch(
     else:
         logger.info(f"Accuracy decreased")
 
-    output_location = f"{output_dir}/{dataset_name}/evomas/"
+    output_location = final_result.get(
+        "output_location",
+        str(Path(output_dir) / dataset_name / final_config_path.stem),
+    )
     logger.info(f"Results saved to: {output_location}")
     logger.info("=" * 80)
 

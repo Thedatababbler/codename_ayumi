@@ -206,6 +206,14 @@ class ExperimentRunner:
             # Add token and time cost statistics (available but not used in summary yet)
             stats['token_costs'] = token_costs
             stats['time_costs'] = time_costs
+            task_traces = [
+                {
+                    "task_id": result.task_id,
+                    "trace": result.metadata.get("trace", []),
+                }
+                for result in results
+                if result.metadata and result.metadata.get("trace")
+            ]
 
             logger.info("\n" + "=" * 80)
             logger.info("EXPERIMENT COMPLETED")
@@ -227,6 +235,7 @@ class ExperimentRunner:
                 "dataset_name": dataset_name,
                 "duration_seconds": duration,
                 "statistics": stats,
+                "task_traces": task_traces,
             }
 
         except Exception as e:

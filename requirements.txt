@@ -10,7 +10,6 @@ nltk
 pydantic
 swebench
 mini-swe-agent
-sweagent
 smolagents[toolkit]
 smolagents[bedrock]
 PyYAML>=6.0

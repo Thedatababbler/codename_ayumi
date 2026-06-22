@@ -1,0 +1,1262 @@
+[
+  {
+    "id": 0,
+    "query": "Delete my last email from nadia",
+    "gt": "['email.delete_email.func(email_id=\"00000479\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete my last email from {name}",
+    "chosen_template": "Delete my last email from {name}"
+  },
+  {
+    "id": 1,
+    "query": "Delete my last email from sofia",
+    "gt": "['email.delete_email.func(email_id=\"00000438\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete my last email from {name}",
+    "chosen_template": "Delete my last email from {name}"
+  },
+  {
+    "id": 2,
+    "query": "Delete my last email from anaya",
+    "gt": "['email.delete_email.func(email_id=\"00000166\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete my last email from {name}",
+    "chosen_template": "Delete my last email from {name}"
+  },
+  {
+    "id": 3,
+    "query": "nadia just sent me an email that I need to delete. Can you get rid of of the most recent email they sent me?",
+    "gt": "['email.delete_email.func(email_id=\"00000479\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete my last email from {name}",
+    "chosen_template": "{name} just sent me an email that I need to delete. Can you get rid of of the most recent email they sent me?"
+  },
+  {
+    "id": 4,
+    "query": "Delete my last email from yuki",
+    "gt": "['email.delete_email.func(email_id=\"00000149\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete my last email from {name}",
+    "chosen_template": "Delete my last email from {name}"
+  },
+  {
+    "id": 5,
+    "query": "I need to delete my last email from leila. Can you do that?",
+    "gt": "['email.delete_email.func(email_id=\"00000052\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete my last email from {name}",
+    "chosen_template": "I need to delete my last email from {name}. Can you do that?"
+  },
+  {
+    "id": 6,
+    "query": "Delete my last email from chenwei",
+    "gt": "['email.delete_email.func(email_id=\"00000211\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete my last email from {name}",
+    "chosen_template": "Delete my last email from {name}"
+  },
+  {
+    "id": 7,
+    "query": "Delete my last email from kofi",
+    "gt": "['email.delete_email.func(email_id=\"00000259\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete my last email from {name}",
+    "chosen_template": "Delete my last email from {name}"
+  },
+  {
+    "id": 8,
+    "query": "anaya just sent me an email that I need to delete. Can you get rid of of the most recent email they sent me?",
+    "gt": "['email.delete_email.func(email_id=\"00000166\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete my last email from {name}",
+    "chosen_template": "{name} just sent me an email that I need to delete. Can you get rid of of the most recent email they sent me?"
+  },
+  {
+    "id": 9,
+    "query": "Delete my last email from jinsoo",
+    "gt": "['email.delete_email.func(email_id=\"00000204\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete my last email from {name}",
+    "chosen_template": "Delete my last email from {name}"
+  },
+  {
+    "id": 10,
+    "query": "All my emails from yuki from the last 3 days need to be deleted. Can you do that?",
+    "gt": "[]",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete all my emails from {name} from the last {days} days",
+    "chosen_template": "All my emails from {name} from the last {days} days need to be deleted. Can you do that?"
+  },
+  {
+    "id": 11,
+    "query": "Delete all my emails from yuki from the last 5 days",
+    "gt": "['email.delete_email.func(email_id=\"00000149\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete all my emails from {name} from the last {days} days",
+    "chosen_template": "Delete all my emails from {name} from the last {days} days"
+  },
+  {
+    "id": 12,
+    "query": "I need to get rid of all my emails from amir from the last 6 days. Can you do delete them?",
+    "gt": "['email.delete_email.func(email_id=\"00000196\")', 'email.delete_email.func(email_id=\"00000291\")', 'email.delete_email.func(email_id=\"00000188\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete all my emails from {name} from the last {days} days",
+    "chosen_template": "I need to get rid of all my emails from {name} from the last {days} days. Can you do delete them?"
+  },
+  {
+    "id": 13,
+    "query": "All my emails from santiago from the last 3 days need to be deleted. Can you do that?",
+    "gt": "['email.delete_email.func(email_id=\"00000348\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete all my emails from {name} from the last {days} days",
+    "chosen_template": "All my emails from {name} from the last {days} days need to be deleted. Can you do that?"
+  },
+  {
+    "id": 14,
+    "query": "I need to get rid of all my emails from nia from the last 4 days. Can you do delete them?",
+    "gt": "['email.delete_email.func(email_id=\"00000066\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete all my emails from {name} from the last {days} days",
+    "chosen_template": "I need to get rid of all my emails from {name} from the last {days} days. Can you do delete them?"
+  },
+  {
+    "id": 15,
+    "query": "I need to get rid of all my emails from raj from the last 3 days. Can you do delete them?",
+    "gt": "['email.delete_email.func(email_id=\"00000402\")', 'email.delete_email.func(email_id=\"00000199\")', 'email.delete_email.func(email_id=\"00000140\")', 'email.delete_email.func(email_id=\"00000421\")', 'email.delete_email.func(email_id=\"00000245\")', 'email.delete_email.func(email_id=\"00000436\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete all my emails from {name} from the last {days} days",
+    "chosen_template": "I need to get rid of all my emails from {name} from the last {days} days. Can you do delete them?"
+  },
+  {
+    "id": 16,
+    "query": "I need to get rid of all my emails from nadia from the last 2 days. Can you do delete them?",
+    "gt": "['email.delete_email.func(email_id=\"00000479\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete all my emails from {name} from the last {days} days",
+    "chosen_template": "I need to get rid of all my emails from {name} from the last {days} days. Can you do delete them?"
+  },
+  {
+    "id": 17,
+    "query": "I need to get rid of all my emails from nadia from the last 4 days. Can you do delete them?",
+    "gt": "['email.delete_email.func(email_id=\"00000070\")', 'email.delete_email.func(email_id=\"00000479\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete all my emails from {name} from the last {days} days",
+    "chosen_template": "I need to get rid of all my emails from {name} from the last {days} days. Can you do delete them?"
+  },
+  {
+    "id": 18,
+    "query": "Delete all my emails from jinsoo from the last 4 days",
+    "gt": "['email.delete_email.func(email_id=\"00000204\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete all my emails from {name} from the last {days} days",
+    "chosen_template": "Delete all my emails from {name} from the last {days} days"
+  },
+  {
+    "id": 19,
+    "query": "Delete all my emails from amir from the last 6 days",
+    "gt": "['email.delete_email.func(email_id=\"00000196\")', 'email.delete_email.func(email_id=\"00000291\")', 'email.delete_email.func(email_id=\"00000188\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Delete all my emails from {name} from the last {days} days",
+    "chosen_template": "Delete all my emails from {name} from the last {days} days"
+  },
+  {
+    "id": 20,
+    "query": "I need to send an email to kofi saying 'Hey kofi,\\n\\nI wanted to let you know that I've completed the tasks for the status briefing. Looking forward to your feedback.\\n\\nCheers,\\n\\nSam' and title it 'Task Update on Improve UX of onboarding process'. Can you do that?",
+    "gt": "['email.send_email.func(recipient=\"kofi.mensah@atlas.com\", subject=\"Task Update on Improve UX of onboarding process\", body=\"Hey kofi,\\\\n\\\\nI wanted to let you know that I\\'ve completed the tasks for the status briefing. Looking forward to your feedback.\\\\n\\\\nCheers,\\\\n\\\\nSam\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Send an email to {name} saying '{body}' and title it '{subject}'",
+    "chosen_template": "I need to send an email to {name} saying '{body}' and title it '{subject}'. Can you do that?"
+  },
+  {
+    "id": 21,
+    "query": "please send an email to jinsoo saying 'Hi jinsoo,\\n\\nStarting on 'Create wireframe for homepage' today. Any preliminary thoughts or resources you recommend before I dive in?\\n\\nBest,\\n\\nSam' and title it 'Task Update on Design logo for website'",
+    "gt": "['email.send_email.func(recipient=\"jinsoo.kim@atlas.com\", subject=\"Task Update on Design logo for website\", body=\"Hi jinsoo,\\\\n\\\\nStarting on \\'Create wireframe for homepage\\' today. Any preliminary thoughts or resources you recommend before I dive in?\\\\n\\\\nBest,\\\\n\\\\nSam\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Send an email to {name} saying '{body}' and title it '{subject}'",
+    "chosen_template": "please send an email to {name} saying '{body}' and title it '{subject}'"
+  },
+  {
+    "id": 22,
+    "query": "I need to send an email to dmitri saying 'Hey dmitri,\\n\\nEncountered a few challenges while working on the Innovation and Creativity Hackathon. Could use your advice.\\n\\nThanks,\\n\\nSam' and title it 'Update on performance evaluation'. Can you do that?",
+    "gt": "['email.send_email.func(recipient=\"dmitri.ivanov@atlas.com\", subject=\"Update on performance evaluation\", body=\"Hey dmitri,\\\\n\\\\nEncountered a few challenges while working on the Innovation and Creativity Hackathon. Could use your advice.\\\\n\\\\nThanks,\\\\n\\\\nSam\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Send an email to {name} saying '{body}' and title it '{subject}'",
+    "chosen_template": "I need to send an email to {name} saying '{body}' and title it '{subject}'. Can you do that?"
+  },
+  {
+    "id": 23,
+    "query": "I need to send an email to chenwei saying 'chenwei,\\n\\nI wanted to let you know that I've completed the tasks for the daily stand-up. Looking forward to your feedback.\\n\\nThanks,\\n\\nSam' and title it 'Update on daily stand-up'. Can you do that?",
+    "gt": "['email.send_email.func(recipient=\"chenwei.zhang@atlas.com\", subject=\"Update on daily stand-up\", body=\"chenwei,\\\\n\\\\nI wanted to let you know that I\\'ve completed the tasks for the daily stand-up. Looking forward to your feedback.\\\\n\\\\nThanks,\\\\n\\\\nSam\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Send an email to {name} saying '{body}' and title it '{subject}'",
+    "chosen_template": "I need to send an email to {name} saying '{body}' and title it '{subject}'. Can you do that?"
+  },
+  {
+    "id": 24,
+    "query": "Send an email to lena saying 'lena,\\n\\nI've been assigned 'Develop prototype for report generation'. Excited to work on this and confident it will greatly improve our backend efficiency.\\n\\nCheers,\\n\\nSam' and title it 'Task Update on Create wireframe for homepage'",
+    "gt": "['email.send_email.func(recipient=\"lena.schmidt@atlas.com\", subject=\"Task Update on Create wireframe for homepage\", body=\"lena,\\\\n\\\\nI\\'ve been assigned \\'Develop prototype for report generation\\'. Excited to work on this and confident it will greatly improve our backend efficiency.\\\\n\\\\nCheers,\\\\n\\\\nSam\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Send an email to {name} saying '{body}' and title it '{subject}'",
+    "chosen_template": "Send an email to {name} saying '{body}' and title it '{subject}'"
+  },
+  {
+    "id": 25,
+    "query": "please send an email to nadia saying 'nadia,\\n\\nI've been assigned 'Develop prototype for report generation'. Excited to work on this and confident it will greatly improve our backend efficiency.\\n\\nCheers,\\n\\nSam' and title it 'Task Update on Create wireframe for homepage'",
+    "gt": "['email.send_email.func(recipient=\"nadia.moreau@atlas.com\", subject=\"Task Update on Create wireframe for homepage\", body=\"nadia,\\\\n\\\\nI\\'ve been assigned \\'Develop prototype for report generation\\'. Excited to work on this and confident it will greatly improve our backend efficiency.\\\\n\\\\nCheers,\\\\n\\\\nSam\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Send an email to {name} saying '{body}' and title it '{subject}'",
+    "chosen_template": "please send an email to {name} saying '{body}' and title it '{subject}'"
+  },
+  {
+    "id": 26,
+    "query": "I need to send an email to amir saying 'amir,\\n\\nRegarding task 'Add authentication for email notification', I've made significant progress but have hit a snag with UI responsiveness. Could use a brainstorm session.\\n\\nAdditionally, I wanted to touch base on some other areas we've been focusing on lately. Our team has been working tirelessly on improving our project management workflows and enhancing collaboration across departments. This effort includes adopting new tools, refining our communication strategies, and ensuring that all team members are fully aligned with our objectifs.\\n\\nRegards,\\n\\nSam' and title it 'Update on status briefing'. Can you do that?",
+    "gt": "['email.send_email.func(recipient=\"amir.ali@atlas.com\", subject=\"Update on status briefing\", body=\"amir,\\\\n\\\\nRegarding task \\'Add authentication for email notification\\', I\\'ve made significant progress but have hit a snag with UI responsiveness. Could use a brainstorm session.\\\\n\\\\nAdditionally, I wanted to touch base on some other areas we\\'ve been focusing on lately. Our team has been working tirelessly on improving our project management workflows and enhancing collaboration across departments. This effort includes adopting new tools, refining our communication strategies, and ensuring that all team members are fully aligned with our objectifs.\\\\n\\\\nRegards,\\\\n\\\\nSam\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Send an email to {name} saying '{body}' and title it '{subject}'",
+    "chosen_template": "I need to send an email to {name} saying '{body}' and title it '{subject}'. Can you do that?"
+  },
+  {
+    "id": 27,
+    "query": "please send an email to aisha saying 'Hi aisha,\\n\\nI have some ideas for the Machine Learning Chat that I'd like to run by you. When are you free?\\n\\nBest,\\n\\nSam' and title it 'Update on Innovation and Creativity Hackathon'",
+    "gt": "['email.send_email.func(recipient=\"aisha.chen@atlas.com\", subject=\"Update on Innovation and Creativity Hackathon\", body=\"Hi aisha,\\\\n\\\\nI have some ideas for the Machine Learning Chat that I\\'d like to run by you. When are you free?\\\\n\\\\nBest,\\\\n\\\\nSam\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Send an email to {name} saying '{body}' and title it '{subject}'",
+    "chosen_template": "please send an email to {name} saying '{body}' and title it '{subject}'"
+  },
+  {
+    "id": 28,
+    "query": "I need to send an email to dmitri saying 'Hey dmitri,\\n\\nI have some ideas for the process review that I'd like to run by you. When are you free?\\n\\nThanks,\\n\\nSam' and title it 'Update on Product Launch Analysis'. Can you do that?",
+    "gt": "['email.send_email.func(recipient=\"dmitri.ivanov@atlas.com\", subject=\"Update on Product Launch Analysis\", body=\"Hey dmitri,\\\\n\\\\nI have some ideas for the process review that I\\'d like to run by you. When are you free?\\\\n\\\\nThanks,\\\\n\\\\nSam\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Send an email to {name} saying '{body}' and title it '{subject}'",
+    "chosen_template": "I need to send an email to {name} saying '{body}' and title it '{subject}'. Can you do that?"
+  },
+  {
+    "id": 29,
+    "query": "I need to send an email to kofi saying 'Hi kofi,\\n\\nI've been assigned 'Fix bug in user management module'. Excited to work on this and confident it will greatly improve our backend efficiency.\\n\\nThanks,\\n\\nSam' and title it 'Update on Corporate Social Responsibility Initiative'. Can you do that?",
+    "gt": "['email.send_email.func(recipient=\"kofi.mensah@atlas.com\", subject=\"Update on Corporate Social Responsibility Initiative\", body=\"Hi kofi,\\\\n\\\\nI\\'ve been assigned \\'Fix bug in user management module\\'. Excited to work on this and confident it will greatly improve our backend efficiency.\\\\n\\\\nThanks,\\\\n\\\\nSam\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Send an email to {name} saying '{body}' and title it '{subject}'",
+    "chosen_template": "I need to send an email to {name} saying '{body}' and title it '{subject}'. Can you do that?"
+  },
+  {
+    "id": 30,
+    "query": "I need to get back to yuki's last email about 'Update on Client Appreciation Gala' with 'Thanks for the update - I will get back to you tomorrow. Can you send the reply for me?",
+    "gt": "['email.reply_email.func(email_id=\"00000234\", body=\"Thanks for the update - I will get back to you tomorrow.\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "chosen_template": "I need to get back to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow. Can you send the reply for me?"
+  },
+  {
+    "id": 31,
+    "query": "Reply to yuki's last email about 'Update on Corporate Social Responsibility Initiative' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "gt": "['email.reply_email.func(email_id=\"00000446\", body=\"Thanks for the update - I will get back to you tomorrow.\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "chosen_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'"
+  },
+  {
+    "id": 32,
+    "query": "I need to get back to dmitri's last email about 'Update on team coordination meeting' with 'Thanks for the update - I will get back to you tomorrow. Can you send the reply for me?",
+    "gt": "['email.reply_email.func(email_id=\"00000313\", body=\"Thanks for the update - I will get back to you tomorrow.\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "chosen_template": "I need to get back to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow. Can you send the reply for me?"
+  },
+  {
+    "id": 33,
+    "query": "Reply to anaya's last email about 'Update on Innovation and Creativity Hackathon' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "gt": "['email.reply_email.func(email_id=\"00000258\", body=\"Thanks for the update - I will get back to you tomorrow.\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "chosen_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'"
+  },
+  {
+    "id": 34,
+    "query": "I need to get back to amir's last email about 'Update on Risk Management Forum' with 'Thanks for the update - I will get back to you tomorrow. Can you send the reply for me?",
+    "gt": "['email.reply_email.func(email_id=\"00000188\", body=\"Thanks for the update - I will get back to you tomorrow.\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "chosen_template": "I need to get back to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow. Can you send the reply for me?"
+  },
+  {
+    "id": 35,
+    "query": "Reply to nia's last email about 'Task Update on Design logo for website' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "gt": "['email.reply_email.func(email_id=\"00000403\", body=\"Thanks for the update - I will get back to you tomorrow.\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "chosen_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'"
+  },
+  {
+    "id": 36,
+    "query": "I need to get back to lena's last email about 'Update on Leadership Training Workshop' with 'Thanks for the update - I will get back to you tomorrow. Can you send the reply for me?",
+    "gt": "['email.reply_email.func(email_id=\"00000048\", body=\"Thanks for the update - I will get back to you tomorrow.\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "chosen_template": "I need to get back to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow. Can you send the reply for me?"
+  },
+  {
+    "id": 37,
+    "query": "Reply to raj's last email about 'Update on IT Systems Update Briefing' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "gt": "['email.reply_email.func(email_id=\"00000001\", body=\"Thanks for the update - I will get back to you tomorrow.\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "chosen_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'"
+  },
+  {
+    "id": 38,
+    "query": "Reply to chenwei's last email about 'Task Update on Develop prototype for login system' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "gt": "['email.reply_email.func(email_id=\"00000239\", body=\"Thanks for the update - I will get back to you tomorrow.\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "chosen_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'"
+  },
+  {
+    "id": 39,
+    "query": "Reply to yuki's last email about 'Task Update on Add authentication for email notification' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "gt": "['email.reply_email.func(email_id=\"00000286\", body=\"Thanks for the update - I will get back to you tomorrow.\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'",
+    "chosen_template": "Reply to {name}'s last email about '{subject}' with 'Thanks for the update - I will get back to you tomorrow.'"
+  },
+  {
+    "id": 40,
+    "query": "carlos needs all the emails from chenwei last week about 'Update on Supply Chain Enhancement Workshop'. Can you forward them?",
+    "gt": "['email.forward_email.func(email_id=\"00000337\", recipient=\"carlos.rodriguez@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}",
+    "chosen_template": "{recipient_name} needs all the emails from {name} last week about '{subject}'. Can you forward them?"
+  },
+  {
+    "id": 41,
+    "query": "can you forward all the emails from anaya last week about 'Update on Board of Directors Conclave' to nadia",
+    "gt": "['email.forward_email.func(email_id=\"00000346\", recipient=\"nadia.moreau@atlas.com\")', 'email.forward_email.func(email_id=\"00000120\", recipient=\"nadia.moreau@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}",
+    "chosen_template": "can you forward all the emails from {name} last week about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 42,
+    "query": "nia needs all the emails from sofia last week about 'Update on Risk Management Forum'. Can you forward them?",
+    "gt": "['email.forward_email.func(email_id=\"00000173\", recipient=\"nia.johnson@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}",
+    "chosen_template": "{recipient_name} needs all the emails from {name} last week about '{subject}'. Can you forward them?"
+  },
+  {
+    "id": 43,
+    "query": "chenwei needs all the emails from nadia last week about 'Task Update on Improve UX of feedback submission'. Can you forward them?",
+    "gt": "['email.forward_email.func(email_id=\"00000198\", recipient=\"chenwei.zhang@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}",
+    "chosen_template": "{recipient_name} needs all the emails from {name} last week about '{subject}'. Can you forward them?"
+  },
+  {
+    "id": 44,
+    "query": "Forward all the emails from fatima last week about 'Task Update on Develop prototype for report generation' to anaya",
+    "gt": "['email.forward_email.func(email_id=\"00000017\", recipient=\"anaya.patel@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 45,
+    "query": "Forward all the emails from anaya last week about 'Update on status briefing' to amir",
+    "gt": "['email.forward_email.func(email_id=\"00000281\", recipient=\"amir.ali@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 46,
+    "query": "Forward all the emails from sofia last week about 'Task Update on Improve UX of onboarding process' to amir",
+    "gt": "['email.forward_email.func(email_id=\"00000264\", recipient=\"amir.ali@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 47,
+    "query": "Forward all the emails from amir last week about 'Task Update on Update brand colors in website' to yuki",
+    "gt": "['email.forward_email.func(email_id=\"00000431\", recipient=\"yuki.tanaka@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 48,
+    "query": "Forward all the emails from akira last week about 'Update on Client Appreciation Gala' to kofi",
+    "gt": "['email.forward_email.func(email_id=\"00000477\", recipient=\"kofi.mensah@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 49,
+    "query": "carlos needs all the emails from nia last week about 'Update on introductory call'. Can you forward them?",
+    "gt": "['email.forward_email.func(email_id=\"00000308\", recipient=\"carlos.rodriguez@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward all the emails from {name} last week about '{subject}' to {recipient_name}",
+    "chosen_template": "{recipient_name} needs all the emails from {name} last week about '{subject}'. Can you forward them?"
+  },
+  {
+    "id": 50,
+    "query": "Forward the latest email about 'Task Update on Add authentication for email notification' to olga",
+    "gt": "['email.forward_email.func(email_id=\"00000436\", recipient=\"olga.petrova@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the latest email about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward the latest email about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 51,
+    "query": "santiago needs the latest email about 'Update on Client Appreciation Gala'. Can you forward it?",
+    "gt": "['email.forward_email.func(email_id=\"00000206\", recipient=\"santiago.martinez@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the latest email about '{subject}' to {recipient_name}",
+    "chosen_template": "{recipient_name} needs the latest email about '{subject}'. Can you forward it?"
+  },
+  {
+    "id": 52,
+    "query": "amir needs the latest email about 'Update on Machine Learning Chat'. Can you forward it?",
+    "gt": "['email.forward_email.func(email_id=\"00000409\", recipient=\"amir.ali@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the latest email about '{subject}' to {recipient_name}",
+    "chosen_template": "{recipient_name} needs the latest email about '{subject}'. Can you forward it?"
+  },
+  {
+    "id": 53,
+    "query": "can you forward the latest email about 'Update on Corporate Governance Workshop' to yuki",
+    "gt": "['email.forward_email.func(email_id=\"00000428\", recipient=\"yuki.tanaka@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the latest email about '{subject}' to {recipient_name}",
+    "chosen_template": "can you forward the latest email about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 54,
+    "query": "Forward the latest email about 'Task Update on Add animation to form submission button' to raj",
+    "gt": "['email.forward_email.func(email_id=\"00000349\", recipient=\"raj.patel@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the latest email about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward the latest email about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 55,
+    "query": "Forward the latest email about 'Task Update on Design logo for website' to dmitri",
+    "gt": "['email.forward_email.func(email_id=\"00000118\", recipient=\"dmitri.ivanov@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the latest email about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward the latest email about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 56,
+    "query": "Forward the latest email about 'Task Update on Design logo for blog' to yuki",
+    "gt": "['email.forward_email.func(email_id=\"00000415\", recipient=\"yuki.tanaka@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the latest email about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward the latest email about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 57,
+    "query": "Forward the latest email about 'Update on team coordination meeting' to chenwei",
+    "gt": "['email.forward_email.func(email_id=\"00000134\", recipient=\"chenwei.zhang@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the latest email about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward the latest email about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 58,
+    "query": "can you forward the latest email about 'Task Update on Design logo for blog' to carlos",
+    "gt": "['email.forward_email.func(email_id=\"00000415\", recipient=\"carlos.rodriguez@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the latest email about '{subject}' to {recipient_name}",
+    "chosen_template": "can you forward the latest email about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 59,
+    "query": "Forward the latest email about 'Task Update on Optimize database query for user management' to aisha",
+    "gt": "['email.forward_email.func(email_id=\"00000422\", recipient=\"aisha.chen@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the latest email about '{subject}' to {recipient_name}",
+    "chosen_template": "Forward the latest email about '{subject}' to {recipient_name}"
+  },
+  {
+    "id": 60,
+    "query": "Forward my most recent email from fatima to kofi",
+    "gt": "['email.forward_email.func(email_id=\"00000119\", recipient=\"kofi.mensah@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward my most recent email from {sender_name} to {recipient_name}",
+    "chosen_template": "Forward my most recent email from {sender_name} to {recipient_name}"
+  },
+  {
+    "id": 61,
+    "query": "Forward my most recent email from kofi to jinsoo",
+    "gt": "['email.forward_email.func(email_id=\"00000259\", recipient=\"jinsoo.kim@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward my most recent email from {sender_name} to {recipient_name}",
+    "chosen_template": "Forward my most recent email from {sender_name} to {recipient_name}"
+  },
+  {
+    "id": 62,
+    "query": "Forward my most recent email from anaya to olga",
+    "gt": "['email.forward_email.func(email_id=\"00000166\", recipient=\"olga.petrova@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward my most recent email from {sender_name} to {recipient_name}",
+    "chosen_template": "Forward my most recent email from {sender_name} to {recipient_name}"
+  },
+  {
+    "id": 63,
+    "query": "can you forward my most recent email from leila to anaya",
+    "gt": "['email.forward_email.func(email_id=\"00000052\", recipient=\"anaya.patel@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward my most recent email from {sender_name} to {recipient_name}",
+    "chosen_template": "can you forward my most recent email from {sender_name} to {recipient_name}"
+  },
+  {
+    "id": 64,
+    "query": "can you forward my most recent email from jinsoo to chenwei",
+    "gt": "['email.forward_email.func(email_id=\"00000204\", recipient=\"chenwei.zhang@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward my most recent email from {sender_name} to {recipient_name}",
+    "chosen_template": "can you forward my most recent email from {sender_name} to {recipient_name}"
+  },
+  {
+    "id": 65,
+    "query": "can you forward my most recent email from kofi to nia",
+    "gt": "['email.forward_email.func(email_id=\"00000259\", recipient=\"nia.johnson@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward my most recent email from {sender_name} to {recipient_name}",
+    "chosen_template": "can you forward my most recent email from {sender_name} to {recipient_name}"
+  },
+  {
+    "id": 66,
+    "query": "fatima needs my most recent email from leila. Can you forward it?",
+    "gt": "['email.forward_email.func(email_id=\"00000052\", recipient=\"fatima.khan@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward my most recent email from {sender_name} to {recipient_name}",
+    "chosen_template": "{recipient_name} needs my most recent email from {sender_name}. Can you forward it?"
+  },
+  {
+    "id": 67,
+    "query": "can you forward my most recent email from sofia to dmitri",
+    "gt": "['email.forward_email.func(email_id=\"00000438\", recipient=\"dmitri.ivanov@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward my most recent email from {sender_name} to {recipient_name}",
+    "chosen_template": "can you forward my most recent email from {sender_name} to {recipient_name}"
+  },
+  {
+    "id": 68,
+    "query": "anaya needs my most recent email from akira. Can you forward it?",
+    "gt": "['email.forward_email.func(email_id=\"00000429\", recipient=\"anaya.patel@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward my most recent email from {sender_name} to {recipient_name}",
+    "chosen_template": "{recipient_name} needs my most recent email from {sender_name}. Can you forward it?"
+  },
+  {
+    "id": 69,
+    "query": "can you forward my most recent email from olga to raj",
+    "gt": "['email.forward_email.func(email_id=\"00000206\", recipient=\"raj.patel@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward my most recent email from {sender_name} to {recipient_name}",
+    "chosen_template": "can you forward my most recent email from {sender_name} to {recipient_name}"
+  },
+  {
+    "id": 70,
+    "query": "Forward the last email about 'Update on feedback discussion' to amir and akira",
+    "gt": "['email.forward_email.func(email_id=\"00000092\", recipient=\"amir.ali@atlas.com\")', 'email.forward_email.func(email_id=\"00000092\", recipient=\"akira.sato@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}",
+    "chosen_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}"
+  },
+  {
+    "id": 71,
+    "query": "Forward the last email about 'Update on Annual Budget Planning Session' to carlos and nadia",
+    "gt": "['email.forward_email.func(email_id=\"00000012\", recipient=\"carlos.rodriguez@atlas.com\")', 'email.forward_email.func(email_id=\"00000012\", recipient=\"nadia.moreau@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}",
+    "chosen_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}"
+  },
+  {
+    "id": 72,
+    "query": "dmitri and yuki need the last email about 'Update on IT Systems Update Briefing'. Can you forward it?",
+    "gt": "['email.forward_email.func(email_id=\"00000412\", recipient=\"dmitri.ivanov@atlas.com\")', 'email.forward_email.func(email_id=\"00000412\", recipient=\"yuki.tanaka@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}",
+    "chosen_template": "{recipient_name1} and {recipient_name2} need the last email about '{subject}'. Can you forward it?"
+  },
+  {
+    "id": 73,
+    "query": "Forward the last email about 'Update on project debrief' to olga and kofi",
+    "gt": "['email.forward_email.func(email_id=\"00000245\", recipient=\"olga.petrova@atlas.com\")', 'email.forward_email.func(email_id=\"00000245\", recipient=\"kofi.mensah@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}",
+    "chosen_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}"
+  },
+  {
+    "id": 74,
+    "query": "lena and aisha need the last email about 'Update on Team Building Retreat'. Can you forward it?",
+    "gt": "['email.forward_email.func(email_id=\"00000262\", recipient=\"lena.schmidt@atlas.com\")', 'email.forward_email.func(email_id=\"00000262\", recipient=\"aisha.chen@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}",
+    "chosen_template": "{recipient_name1} and {recipient_name2} need the last email about '{subject}'. Can you forward it?"
+  },
+  {
+    "id": 75,
+    "query": "Forward the last email about 'Update on Board of Directors Conclave' to akira and yuki",
+    "gt": "['email.forward_email.func(email_id=\"00000120\", recipient=\"akira.sato@atlas.com\")', 'email.forward_email.func(email_id=\"00000120\", recipient=\"yuki.tanaka@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}",
+    "chosen_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}"
+  },
+  {
+    "id": 76,
+    "query": "Forward the last email about 'Update on introductory call' to lena and nadia",
+    "gt": "['email.forward_email.func(email_id=\"00000308\", recipient=\"lena.schmidt@atlas.com\")', 'email.forward_email.func(email_id=\"00000308\", recipient=\"nadia.moreau@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}",
+    "chosen_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}"
+  },
+  {
+    "id": 77,
+    "query": "can you forward the last email about 'Update on Machine Learning Chat' to nadia and jinsoo",
+    "gt": "['email.forward_email.func(email_id=\"00000409\", recipient=\"nadia.moreau@atlas.com\")', 'email.forward_email.func(email_id=\"00000409\", recipient=\"jinsoo.kim@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}",
+    "chosen_template": "can you forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}"
+  },
+  {
+    "id": 78,
+    "query": "raj and sofia need the last email about 'Update on introductory call'. Can you forward it?",
+    "gt": "['email.forward_email.func(email_id=\"00000308\", recipient=\"raj.patel@atlas.com\")', 'email.forward_email.func(email_id=\"00000308\", recipient=\"sofia.santos@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}",
+    "chosen_template": "{recipient_name1} and {recipient_name2} need the last email about '{subject}'. Can you forward it?"
+  },
+  {
+    "id": 79,
+    "query": "Forward the last email about 'Update on casual catch-up' to anaya and luis",
+    "gt": "['email.forward_email.func(email_id=\"00000208\", recipient=\"anaya.patel@atlas.com\")', 'email.forward_email.func(email_id=\"00000208\", recipient=\"luis.ortiz@atlas.com\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}",
+    "chosen_template": "Forward the last email about '{subject}' to {recipient_name1} and {recipient_name2}"
+  },
+  {
+    "id": 80,
+    "query": "I need to reply to the latest email from sofia with 'Got it, thank you!'. Can you do that?",
+    "gt": "['email.reply_email.func(email_id=\"00000438\", body=\"Got it, thank you!\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'",
+    "chosen_template": "I need to reply to the latest email from {sender_name} with 'Got it, thank you!'. Can you do that?"
+  },
+  {
+    "id": 81,
+    "query": "can you reply to the latest email from carlos with 'Got it, thank you!'",
+    "gt": "['email.reply_email.func(email_id=\"00000068\", body=\"Got it, thank you!\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'",
+    "chosen_template": "can you reply to the latest email from {sender_name} with 'Got it, thank you!'"
+  },
+  {
+    "id": 82,
+    "query": "Reply to the latest email from chenwei with 'Got it, thank you!'",
+    "gt": "['email.reply_email.func(email_id=\"00000211\", body=\"Got it, thank you!\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'",
+    "chosen_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'"
+  },
+  {
+    "id": 83,
+    "query": "can you reply to the latest email from nia with 'Got it, thank you!'",
+    "gt": "['email.reply_email.func(email_id=\"00000066\", body=\"Got it, thank you!\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'",
+    "chosen_template": "can you reply to the latest email from {sender_name} with 'Got it, thank you!'"
+  },
+  {
+    "id": 84,
+    "query": "Reply to the latest email from akira with 'Got it, thank you!'",
+    "gt": "['email.reply_email.func(email_id=\"00000429\", body=\"Got it, thank you!\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'",
+    "chosen_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'"
+  },
+  {
+    "id": 85,
+    "query": "Reply to the latest email from sofia with 'Got it, thank you!'",
+    "gt": "['email.reply_email.func(email_id=\"00000438\", body=\"Got it, thank you!\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'",
+    "chosen_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'"
+  },
+  {
+    "id": 86,
+    "query": "I need to reply to the latest email from amir with 'Got it, thank you!'. Can you do that?",
+    "gt": "['email.reply_email.func(email_id=\"00000188\", body=\"Got it, thank you!\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'",
+    "chosen_template": "I need to reply to the latest email from {sender_name} with 'Got it, thank you!'. Can you do that?"
+  },
+  {
+    "id": 87,
+    "query": "I need to reply to the latest email from nia with 'Got it, thank you!'. Can you do that?",
+    "gt": "['email.reply_email.func(email_id=\"00000066\", body=\"Got it, thank you!\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'",
+    "chosen_template": "I need to reply to the latest email from {sender_name} with 'Got it, thank you!'. Can you do that?"
+  },
+  {
+    "id": 88,
+    "query": "Reply to the latest email from santiago with 'Got it, thank you!'",
+    "gt": "['email.reply_email.func(email_id=\"00000348\", body=\"Got it, thank you!\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'",
+    "chosen_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'"
+  },
+  {
+    "id": 89,
+    "query": "I need to reply to the latest email from kofi with 'Got it, thank you!'. Can you do that?",
+    "gt": "['email.reply_email.func(email_id=\"00000259\", body=\"Got it, thank you!\")']",
+    "tag": [
+      "WorkBench-Email"
+    ],
+    "source": "WorkBench",
+    "domains": [
+      "email"
+    ],
+    "base_template": "Reply to the latest email from {sender_name} with 'Got it, thank you!'",
+    "chosen_template": "I need to reply to the latest email from {sender_name} with 'Got it, thank you!'. Can you do that?"
+  }
+]

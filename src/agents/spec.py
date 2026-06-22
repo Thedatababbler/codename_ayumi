@@ -38,6 +38,9 @@ class AgentSpec(BaseModel):
     """
     id: str = Field(..., description="Unique identifier for the agent")
     role: str = Field(..., description="Agent role (e.g., 'worker', 'aggregator', 'coordinator')")
+    canonical_role: Optional[str] = Field(default=None, description="Canonical role label for graph export/training")
+    role_family: Optional[str] = Field(default=None, description="Coarse canonical role family for graph export/training")
+    slot_index: Optional[int] = Field(default=None, description="Optional index for repeated canonical roles")
     agent_type: str = Field(default="CodeAgent", description="Type of agent (CodeAgent, ToolCallingAgent, etc.)")
     model_id: str = Field(..., description="Model identifier (e.g., 'bedrock:us.anthropic.claude-sonnet-4-20250514-v1:0')")
     prompt: Optional[str] = Field(default=None, description="Prompt template name or inline prompt")

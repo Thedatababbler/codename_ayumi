@@ -18,6 +18,11 @@ from src.agents.runners.base import BaseAgentRunner
 logger = logging.getLogger(__name__)
 
 
+def estimate_tokens(text: str) -> int:
+    """Estimate token count without adding a tokenizer dependency."""
+    return max(1, len(text) // 4) if text else 0
+
+
 def _get_runner_class(backend: str):
     """Lazily import and return the runner class for a backend."""
     if backend == "smolagents":
@@ -47,6 +52,7 @@ class MasRuntime:
         self.mas_spec = mas_spec
         self._runners = {}  # Cache runners by backend type
         self.runner = self._get_runner()  # Default runner for MAS-level backend
+        self.context = None
 
     def _get_runner(self, backend: str = None) -> BaseAgentRunner:
         """Get the appropriate agent runner based on backend.
@@ -109,6 +115,19 @@ class MasRuntime:
 
         return self._get_runner(backend)
 
+    def _record_edge_consumption(self, agent_id: str, context: Context):
+        """Trace which dependency reports are consumed by an agent."""
+        dependencies = self.mas_spec.topology.get_dependencies(agent_id)
+        for source_id in dependencies:
+            report_text = context.reports.get(source_id, "")
+            context.add_edge_consumption(
+                source_agent=source_id,
+                target_agent=agent_id,
+                char_count=len(report_text),
+                token_count=estimate_tokens(report_text),
+                metadata={"source": "dependency_report"},
+            )
+
     def run(self, task: str) -> tuple:
         """Execute the MAS on a given task.
 
@@ -126,6 +145,7 @@ class MasRuntime:
 
         # Initialize context
         context = Context(task=task)
+        self.context = context
 
         # Get execution order
         execution_order = self.mas_spec.get_execution_order()
@@ -141,6 +161,7 @@ class MasRuntime:
 
         # Aggregate metadata from all executed agents
         metadata = self._aggregate_metadata_from_context(context)
+        metadata["trace"] = context.trace
 
         logger.info("=" * 60)
         logger.info(f"MAS Execution Completed: {self.mas_spec.name}")
@@ -198,6 +219,7 @@ class MasRuntime:
             for agent_id in agent_ids:
                 agent_spec = self.mas_spec.agents[agent_id]
                 runner = self._get_runner_for_agent(agent_spec)
+                self._record_edge_consumption(agent_id, context)
                 future = executor.submit(runner.run, agent_spec, task, context.model_dump())
                 futures[future] = agent_id
 
@@ -226,6 +248,7 @@ class MasRuntime:
             for agent_id in worker_ids:
                 agent_spec = self.mas_spec.agents[agent_id]
                 runner = self._get_runner_for_agent(agent_spec)
+                self._record_edge_consumption(agent_id, context)
                 future = executor.submit(
                     runner.run,
                     agent_spec,
@@ -267,6 +290,7 @@ class MasRuntime:
 
         agent_spec = self.mas_spec.agents[agent_id]
         runner = self._get_runner_for_agent(agent_spec)
+        self._record_edge_consumption(agent_id, context)
 
         try:
             result: AgentResult = runner.run(

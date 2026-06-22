@@ -6,6 +6,20 @@ from typing import List, Dict, Optional
 from pydantic import BaseModel, Field
 
 
+class TypedEdgeSpec(BaseModel):
+    """Optional graph metadata for a communication edge."""
+
+    source: str = Field(..., description="Source agent ID")
+    target: str = Field(..., description="Target agent ID")
+    edge_type: str = Field(default="report", description="Canonical graph edge type")
+    max_turns: Optional[int] = Field(default=None, description="Optional turn budget for the edge")
+    budget: Optional[float] = Field(default=None, description="Optional scalar budget for the edge")
+    stage: Optional[int] = Field(default=None, description="Optional execution/training stage")
+
+    class Config:
+        extra = "allow"
+
+
 class RoutingConfig(BaseModel):
     """Configuration for how agents communicate and pass context.
 
@@ -23,6 +37,10 @@ class RoutingConfig(BaseModel):
     edges: Optional[List[Dict[str, str]]] = Field(
         default=None,
         description="Alternative edge-based representation (from -> to)"
+    )
+    typed_edges: Optional[List[TypedEdgeSpec]] = Field(
+        default=None,
+        description="Optional typed graph edges for export/training; execution still uses reports_to"
     )
 
     class Config:

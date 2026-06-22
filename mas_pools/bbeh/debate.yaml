@@ -6,7 +6,7 @@ agents:
     id: d1_r1
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_initial
     tools: &id001 []
     max_tokens: 4096
@@ -16,7 +16,7 @@ agents:
     id: d2_r1
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_initial
     tools: *id001
     max_tokens: 4096
@@ -26,7 +26,7 @@ agents:
     id: d3_r1
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_initial
     tools: *id001
     max_tokens: 4096
@@ -36,7 +36,7 @@ agents:
     id: d4_r1
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_initial
     tools: *id001
     max_tokens: 4096
@@ -46,7 +46,7 @@ agents:
     id: d5_r1
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_initial
     tools: *id001
     max_tokens: 4096
@@ -56,7 +56,7 @@ agents:
     id: d6_r1
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_initial
     tools: *id001
     max_tokens: 4096
@@ -66,7 +66,7 @@ agents:
     id: d1_r2
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -76,7 +76,7 @@ agents:
     id: d2_r2
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -86,7 +86,7 @@ agents:
     id: d3_r2
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -96,7 +96,7 @@ agents:
     id: d4_r2
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -106,7 +106,7 @@ agents:
     id: d5_r2
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -116,7 +116,7 @@ agents:
     id: d6_r2
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -126,7 +126,7 @@ agents:
     id: d1_r3
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -136,7 +136,7 @@ agents:
     id: d2_r3
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -146,7 +146,7 @@ agents:
     id: d3_r3
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -156,7 +156,7 @@ agents:
     id: d4_r3
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -166,7 +166,7 @@ agents:
     id: d5_r3
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -176,7 +176,7 @@ agents:
     id: d6_r3
     role: debater
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0
+    model_id: openai:gpt-5-mini
     prompt: debater_round
     tools: *id001
     max_tokens: 4096
@@ -186,7 +186,7 @@ agents:
     id: moderator
     role: aggregator
     agent_type: CodeAgent
-    model_id: bedrock:us.anthropic.claude-sonnet-4-20250514-v1:0
+    model_id: openai:gpt-5-mini
     prompt: aggregator
     tools: *id001
     max_tokens: 4096

@@ -1,0 +1,225 @@
+{
+  "query_id": "example-bbeh-majority-vote",
+  "query": "Example BBEH query",
+  "dataset": "bbeh_mini",
+  "mas_name": "majority_vote_bbeh",
+  "reward": null,
+  "stats": {},
+  "nodes": [
+    {
+      "id": "worker1",
+      "role": "worker",
+      "canonical_role": "solver",
+      "role_family": "reasoning",
+      "slot_index": null,
+      "agent_type": "CodeAgent",
+      "model_id": "bedrock:qwen.qwen3-235b-a22b-2507-v1:0",
+      "tools": []
+    },
+    {
+      "id": "worker2",
+      "role": "worker",
+      "canonical_role": "solver",
+      "role_family": "reasoning",
+      "slot_index": null,
+      "agent_type": "CodeAgent",
+      "model_id": "bedrock:qwen.qwen3-235b-a22b-2507-v1:0",
+      "tools": []
+    },
+    {
+      "id": "worker3",
+      "role": "worker",
+      "canonical_role": "solver",
+      "role_family": "reasoning",
+      "slot_index": null,
+      "agent_type": "CodeAgent",
+      "model_id": "bedrock:qwen.qwen3-235b-a22b-2507-v1:0",
+      "tools": []
+    },
+    {
+      "id": "worker4",
+      "role": "worker",
+      "canonical_role": "solver",
+      "role_family": "reasoning",
+      "slot_index": null,
+      "agent_type": "CodeAgent",
+      "model_id": "bedrock:qwen.qwen3-235b-a22b-2507-v1:0",
+      "tools": []
+    },
+    {
+      "id": "worker5",
+      "role": "worker",
+      "canonical_role": "solver",
+      "role_family": "reasoning",
+      "slot_index": null,
+      "agent_type": "CodeAgent",
+      "model_id": "bedrock:qwen.qwen3-235b-a22b-2507-v1:0",
+      "tools": []
+    },
+    {
+      "id": "worker6",
+      "role": "worker",
+      "canonical_role": "solver",
+      "role_family": "reasoning",
+      "slot_index": null,
+      "agent_type": "CodeAgent",
+      "model_id": "bedrock:qwen.qwen3-235b-a22b-2507-v1:0",
+      "tools": []
+    },
+    {
+      "id": "aggregator",
+      "role": "aggregator",
+      "canonical_role": "aggregator",
+      "role_family": "aggregation",
+      "slot_index": null,
+      "agent_type": "CodeAgent",
+      "model_id": "bedrock:global.anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "tools": []
+    }
+  ],
+  "edges": [
+    {
+      "source": "worker1",
+      "target": "aggregator",
+      "edge_type": "aggregate",
+      "binary": 1,
+      "weight": 0.16666666666666666,
+      "message_count": null,
+      "token_count": null,
+      "stage": null
+    },
+    {
+      "source": "worker2",
+      "target": "aggregator",
+      "edge_type": "aggregate",
+      "binary": 1,
+      "weight": 0.16666666666666666,
+      "message_count": null,
+      "token_count": null,
+      "stage": null
+    },
+    {
+      "source": "worker3",
+      "target": "aggregator",
+      "edge_type": "aggregate",
+      "binary": 1,
+      "weight": 0.16666666666666666,
+      "message_count": null,
+      "token_count": null,
+      "stage": null
+    },
+    {
+      "source": "worker4",
+      "target": "aggregator",
+      "edge_type": "aggregate",
+      "binary": 1,
+      "weight": 0.16666666666666666,
+      "message_count": null,
+      "token_count": null,
+      "stage": null
+    },
+    {
+      "source": "worker5",
+      "target": "aggregator",
+      "edge_type": "aggregate",
+      "binary": 1,
+      "weight": 0.16666666666666666,
+      "message_count": null,
+      "token_count": null,
+      "stage": null
+    },
+    {
+      "source": "worker6",
+      "target": "aggregator",
+      "edge_type": "aggregate",
+      "binary": 1,
+      "weight": 0.16666666666666666,
+      "message_count": null,
+      "token_count": null,
+      "stage": null
+    }
+  ],
+  "active_nodes": [
+    "worker1",
+    "worker2",
+    "worker3",
+    "worker4",
+    "worker5",
+    "worker6",
+    "aggregator"
+  ],
+  "adjacency": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "node_order": [
+    "worker1",
+    "worker2",
+    "worker3",
+    "worker4",
+    "worker5",
+    "worker6",
+    "aggregator"
+  ]
+}

@@ -47,6 +47,25 @@ class Context(BaseModel):
 
         self.trace.append(trace_entry)
 
+    def add_edge_consumption(
+        self,
+        source_agent: str,
+        target_agent: str,
+        char_count: Optional[int] = None,
+        token_count: Optional[int] = None,
+        metadata: Optional[Dict[str, Any]] = None,
+    ):
+        """Record that target_agent consumed source_agent's report/context."""
+        trace_entry = {
+            "action": "edge_consumption",
+            "source_agent": source_agent,
+            "target_agent": target_agent,
+            "char_count": char_count,
+            "token_count": token_count,
+            "metadata": metadata or {},
+        }
+        self.trace.append(trace_entry)
+
     def get_reports_for(self, agent_ids: List[str]) -> Dict[str, str]:
         """Get reports from specific agents.
 

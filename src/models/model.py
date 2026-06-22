@@ -480,6 +480,7 @@ class OpenAIModel:
         self,
         model: str,
         api_key: Optional[str] = None,
+        base_url: Optional[str] = None,
         max_tokens: int = 4096,
         temperature: float = 0.7,
         top_p: float = 1.0,
@@ -490,6 +491,7 @@ class OpenAIModel:
         self.temperature = temperature
         self.top_p = top_p
         self.api_key = api_key or os.environ.get("OPENAI_API_KEY")
+        self.base_url = base_url or os.environ.get("OPENAI_BASE_URL")
 
         # Token usage tracking (cumulative across all calls)
         self._cumulative_input_tokens = 0
@@ -503,7 +505,14 @@ class OpenAIModel:
         try:
             import openai
             self.openai = openai
-            self.client = openai.OpenAI(api_key=self.api_key, max_retries=10, timeout=120.0)
+            client_kwargs = {
+                "api_key": self.api_key,
+                "max_retries": 10,
+                "timeout": 120.0,
+            }
+            if self.base_url:
+                client_kwargs["base_url"] = self.base_url
+            self.client = openai.OpenAI(**client_kwargs)
             logger.info(f"Initialized OpenAI model: {model}")
         except ImportError:
             raise ImportError("openai library is required for OpenAI models. Install with: pip install openai")

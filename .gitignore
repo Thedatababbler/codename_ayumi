@@ -19,6 +19,7 @@ logs/
 
 # files
 test*.py
+!tests/test*.py
 *.pyc
 .DS_Store
 .env

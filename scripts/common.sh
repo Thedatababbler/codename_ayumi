@@ -13,13 +13,16 @@ REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_ROOT"
 
 # --- Conda env ---
-CONDA_ENV="${CONDA_ENV:-mas}"
-PY_RUN=(conda run -n "$CONDA_ENV" --no-capture-output python -u)
-
+# CONDA_ENV="${CONDA_ENV:-mas}"
+# PY_RUN=(conda run -n "$CONDA_ENV" --no-capture-output python -u)
+PY_RUN=(python -u)
 # --- Model defaults ---
 # Meta-model and judge share the same Sonnet 4.5 default so the reward
 # signal and the evolutionary operator use the same reasoning backbone.
-META_MODEL="${META_MODEL:-bedrock:global.anthropic.claude-sonnet-4-5-20250929-v1:0}"
+# META_MODEL="${META_MODEL:-bedrock:global.anthropic.claude-sonnet-4-5-20250929-v1:0}"
+
+# JUDGE_MODEL="${JUDGE_MODEL:-$META_MODEL}"
+META_MODEL="${META_MODEL:-openai:gpt-5-mini}"
 JUDGE_MODEL="${JUDGE_MODEL:-$META_MODEL}"
 
 # Worker model palette the meta-model can choose from when generating MAS
@@ -28,9 +31,10 @@ if [[ -n "${AGENT_MODELS:-}" ]]; then
     read -ra AGENT_MODELS <<< "$AGENT_MODELS"
 else
     AGENT_MODELS=(
-        "bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0"
-        "bedrock:qwen.qwen3-235b-a22b-2507-v1:0"
-        "bedrock:qwen.qwen3-coder-480b-a35b-v1:0"
+        "openai:gpt-5-mini"
+        # "bedrock:us.anthropic.claude-3-5-sonnet-20241022-v2:0"
+        # "bedrock:qwen.qwen3-235b-a22b-2507-v1:0"
+        # "bedrock:qwen.qwen3-coder-480b-a35b-v1:0"
     )
 fi
 
